@@ -10,7 +10,41 @@
   <rights>All rights reserved 2026, 彭宇豪</rights>
   <subtitle>学习记录博客</subtitle>
   <title>彭宇豪的博客</title>
-  <updated>2026-12-02T12:58:02.783Z</updated>
+  <updated>2026-12-03T13:34:42.893Z</updated>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
+    <content>
+      <![CDATA[<p>今天学了I2C通信，硬件电路，时序<br>一边看视频一边记笔记，印象比较深刻</p>]]>
+    </content>
+    <id>http://example.com/2026/12/03/261203%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
+    <link href="http://example.com/2026/12/03/261203%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
+    <published>2026-12-03T13:33:44.000Z</published>
+    <summary>
+      <![CDATA[<p>今天学了I2C通信，硬件电路，时序<br>一边看视频一边记笔记，印象比较深刻</p>]]>
+    </summary>
+    <title>261203学习记录</title>
+    <updated>2026-12-03T13:34:42.893Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
+    <content>
+      <![CDATA[<p>今天练手臂，窄推力量提升了，手臂肌肉也明显了，加油<br>下午买了尼古喵的日税烟和烟丝用了六百，应该要交250的税，留着过年抽</p>]]>
+    </content>
+    <id>http://example.com/2026/12/03/261203%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
+    <link href="http://example.com/2026/12/03/261203%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
+    <published>2026-12-03T13:33:40.000Z</published>
+    <summary>
+      <![CDATA[<p>今天练手臂，窄推力量提升了，手臂肌肉也明显了，加油<br>下午买了尼古喵的日税烟和烟丝用了六百，应该要交250的税，留着过年抽</p>]]>
+    </summary>
+    <title>261203生活日常</title>
+    <updated>2026-12-03T13:36:13.218Z</updated>
+  </entry>
   <entry>
     <author>
       <name>彭宇豪</name>
@@ -313,38 +347,5 @@
     </summary>
     <title>261124学习记录</title>
     <updated>2026-11-24T13:29:04.497Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
-    <content>
-      <![CDATA[<p>今天学了ADC的单通道和双通道<br>ADC可以i把引脚上连续变化的模拟电压转换为内存中存储的数字变量，建立模拟电路到数字电路的桥梁<br>1.开启ADC和GPIO的时钟<br>2.设置ADC时钟的分频，ADC的最大频率是14MHz,所以选6分频RCC_ADCCLKConfig<br>3.GPIO初始化模式选GPIO_Mode_AIN，模拟输入<br>4.ADC_RegularChannelConfig配置通道<br>5.ADC初始化<br>（<br>ADC_Mode模式<br>ADC_DataAlign 数据对齐<br>ADC_ExternalTrigConv外部触发<br>ADC_ContinuousConvMode连续转换<br>ADC_ScanConvMode扫描模式<br>ADC_NbrOfChannel通道数)<br>6.ADC使能<br>7.ADC校准</p><figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">      ADC_ResetCalibration(ADC1);</span><br><span class="line"><span class="keyword">while</span> (ADC_GetResetCalibrationStatus(ADC1) == SET);</span><br><span class="line">ADC_StartCalibration(ADC1);</span><br><span class="line"><span class="keyword">while</span> (ADC_GetCalibrationStatus(ADC1) == SET);</span><br></pre></td></tr></table></figure><p>如果想在不使用DMA的情况下使用多通道<br>可以将ADInit里的通道配置删除，在取值函数里列出</p><figure class="highlight c"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br></pre></td><td class="code"><pre><span class="line"><span class="type">uint16_t</span> <span class="title function_">AD_GetValue</span><span class="params">(<span class="type">uint8_t</span> ADC_Channel)</span></span><br><span class="line">&#123;</span><br><span class="line">ADC_RegularChannelConfig(ADC1, ADC_Channel, <span class="number">1</span>, ADC_SampleTime_55Cycles5);<span class="comment">//在每次转换前，根据函数形参灵活更改规则组的通道1</span></span><br><span class="line">ADC_SoftwareStartConvCmd(ADC1, ENABLE);<span class="comment">//软件触发AD转换一次</span></span><br><span class="line"><span class="keyword">while</span> (ADC_GetFlagStatus(ADC1, ADC_FLAG_EOC) == RESET);<span class="comment">//等待EOC标志位，即等待AD转换结束</span></span><br><span class="line"><span class="keyword">return</span> ADC_GetConversionValue(ADC1);<span class="comment">//读数据寄存器，得到AD转换的结果</span></span><br><span class="line">&#125;</span><br></pre></td></tr></table></figure>]]>
-    </content>
-    <id>http://example.com/2026/11/23/261123%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
-    <link href="http://example.com/2026/11/23/261123%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
-    <published>2026-11-23T13:36:22.000Z</published>
-    <summary>
-      <![CDATA[<p>今天学了ADC的单通道和双通道<br>ADC可以i把引脚上连续变化的模拟电压转换为内存中存储的数字变量，建立模拟电路到数字电路的桥梁<br>1.开启ADC和GPIO的时钟<br>2.设置ADC时钟的分频，ADC的最大频率是14MHz,所以选6分频RCC_ADCCLKConf]]>
-    </summary>
-    <title>261123学习记录</title>
-    <updated>2026-11-23T13:48:06.150Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <content>
-      <![CDATA[<p>今天休息日，早上八点半起的，有点完就没吃早饭，喝了粉和坚果<br>中午吃的有点脏，拉肚子了，之后不能这样，要干净一点</p>]]>
-    </content>
-    <id>http://example.com/2026/11/23/261123%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
-    <link href="http://example.com/2026/11/23/261123%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
-    <published>2026-11-23T13:36:15.000Z</published>
-    <summary>
-      <![CDATA[<p>今天休息日，早上八点半起的，有点完就没吃早饭，喝了粉和坚果<br>中午吃的有点脏，拉肚子了，之后不能这样，要干净一点</p>]]>
-    </summary>
-    <title>261123生活日常</title>
-    <updated>2026-11-23T13:37:31.885Z</updated>
   </entry>
 </feed>
