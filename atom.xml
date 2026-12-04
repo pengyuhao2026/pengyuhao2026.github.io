@@ -10,7 +10,40 @@
   <rights>All rights reserved 2026, 彭宇豪</rights>
   <subtitle>学习记录博客</subtitle>
   <title>彭宇豪的博客</title>
-  <updated>2026-12-03T13:34:42.893Z</updated>
+  <updated>2026-12-04T12:37:50.570Z</updated>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <content>
+      <![CDATA[<p>今天休息日，中午吃的牛腩饭<br>下午上了一节课<br>到了期末月了，要考好几门课，还好是开卷</p>]]>
+    </content>
+    <id>http://example.com/2026/12/04/261204%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
+    <link href="http://example.com/2026/12/04/261204%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
+    <published>2026-12-04T12:36:44.000Z</published>
+    <summary>
+      <![CDATA[<p>今天休息日，中午吃的牛腩饭<br>下午上了一节课<br>到了期末月了，要考好几门课，还好是开卷</p>]]>
+    </summary>
+    <title>261204生活日常</title>
+    <updated>2026-12-04T12:37:50.570Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
+    <content>
+      <![CDATA[<p>今天学了I2C的软件读写，逻辑还是很重要，本来很复杂的事情跟着up主一起写就会发现<br>每一步我都能看懂，但要我自己写就写不出来，要培养写代码的逻辑</p>]]>
+    </content>
+    <id>http://example.com/2026/12/04/261204%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
+    <link href="http://example.com/2026/12/04/261204%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
+    <published>2026-12-04T12:36:27.000Z</published>
+    <summary>
+      <![CDATA[<p>今天学了I2C的软件读写，逻辑还是很重要，本来很复杂的事情跟着up主一起写就会发现<br>每一步我都能看懂，但要我自己写就写不出来，要培养写代码的逻辑</p>]]>
+    </summary>
+    <title>261204学习记录</title>
+    <updated>2026-12-04T12:39:24.146Z</updated>
+  </entry>
   <entry>
     <author>
       <name>彭宇豪</name>
@@ -313,39 +346,5 @@
     </summary>
     <title>261125生活日常</title>
     <updated>2026-11-25T13:51:29.201Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
-    <content>
-      <![CDATA[<p>今天周二，是练胸日<br>第一个主项是平板卧推，从热身到90kg推了三个，感觉100kg也就不到一个月就能完成<br>具体再看我的情况<br>但是平板练完之后，其他的动作明显力量小了很多，全部练完一看，只过了70分钟<br>下次要增加组间歇时间，要兼容重量和容量<br>我发现在我训练的健身房楼下的小区里就有充电桩，还比学校的便宜，以后应该没有电量焦虑了<br>我买了新的刀切草，140一斤，等到了要试试<br>我很期待放寒假时的生活，学习健身再加一个做饭<br>我打算买一个小的笔记本，用来记录学习stm32的内容</p>]]>
-    </content>
-    <id>http://example.com/2026/11/24/261124%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
-    <link href="http://example.com/2026/11/24/261124%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
-    <published>2026-11-24T13:19:44.000Z</published>
-    <summary>
-      <![CDATA[<p>今天周二，是练胸日<br>第一个主项是平板卧推，从热身到90kg推了三个，感觉100kg也就不到一个月就能完成<br>具体再看我的情况<br>但是平板练完之后，其他的动作明显力量小了很多，全部练完一看，只过了70分钟<br>下次要增加组间歇时间，要兼容重量和容量<br>我发]]>
-    </summary>
-    <title>261124生活日常</title>
-    <updated>2026-11-24T13:25:34.916Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
-    <content>
-      <![CDATA[<p>今天学习了DMA的数据转运和DMA+AD的多通道<br>我小小改变了学习方法<br>一边看视频一边记笔记<br>感觉这样能更节省时间，也能印象更深<br>前面的理论部分比较轻松<br>到了后边多通道的实际部分就有点乱了<br>明天要搞清楚</p>]]>
-    </content>
-    <id>http://example.com/2026/11/24/261124%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
-    <link href="http://example.com/2026/11/24/261124%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
-    <published>2026-11-24T13:19:36.000Z</published>
-    <summary>
-      <![CDATA[<p>今天学习了DMA的数据转运和DMA+AD的多通道<br>我小小改变了学习方法<br>一边看视频一边记笔记<br>感觉这样能更节省时间，也能印象更深<br>前面的理论部分比较轻松<br>到了后边多通道的实际部分就有点乱了<br>明天要搞清楚</p>]]>
-    </summary>
-    <title>261124学习记录</title>
-    <updated>2026-11-24T13:29:04.497Z</updated>
   </entry>
 </feed>
