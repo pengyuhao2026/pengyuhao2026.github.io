@@ -10,7 +10,41 @@
   <rights>All rights reserved 2026, 彭宇豪</rights>
   <subtitle>学习记录博客</subtitle>
   <title>彭宇豪的博客</title>
-  <updated>2026-12-04T12:37:50.570Z</updated>
+  <updated>2026-12-05T11:50:01.439Z</updated>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
+    <content>
+      <![CDATA[<p>今天把I2C硬件的课程学了，有点复杂但还好<br>还把代码自己写了一遍，虽然不怎么熟练<br>但只要有印象就行，我想做的是硬件</p>]]>
+    </content>
+    <id>http://example.com/2026/12/05/261205%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
+    <link href="http://example.com/2026/12/05/261205%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
+    <published>2026-12-05T11:46:38.000Z</published>
+    <summary>
+      <![CDATA[<p>今天把I2C硬件的课程学了，有点复杂但还好<br>还把代码自己写了一遍，虽然不怎么熟练<br>但只要有印象就行，我想做的是硬件</p>]]>
+    </summary>
+    <title>261205学习记录</title>
+    <updated>2026-12-05T11:50:01.439Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
+    <content>
+      <![CDATA[<p>今天练腿，有点感冒<br>深蹲最后一组没做到，但其他动作都做完了还加了重量<br>我觉得我的深蹲动作很有问题<br>不管了，先在100公斤停一段时间吧</p>]]>
+    </content>
+    <id>http://example.com/2026/12/05/261205%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
+    <link href="http://example.com/2026/12/05/261205%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
+    <published>2026-12-05T11:46:30.000Z</published>
+    <summary>
+      <![CDATA[<p>今天练腿，有点感冒<br>深蹲最后一组没做到，但其他动作都做完了还加了重量<br>我觉得我的深蹲动作很有问题<br>不管了，先在100公斤停一段时间吧</p>]]>
+    </summary>
+    <title>261205生活日常</title>
+    <updated>2026-12-05T11:48:40.676Z</updated>
+  </entry>
   <entry>
     <author>
       <name>彭宇豪</name>
@@ -312,39 +346,5 @@
     </summary>
     <title>261126生活日常</title>
     <updated>2026-11-26T13:35:06.172Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
-    <content>
-      <![CDATA[<p>今天把DMA数据转运和DMA+ADC多通道的代码搞清楚了<br>还写了笔记，把DMA和ADC的知识梳理了一遍<br>这两个工程写清楚了其实不难<br>第一个工程<br>用DMA把数组的数据转到另一个数组<br>要注意的是因为要传数组和大小进去，DMA初始化要注意参数的类型<br>要类型强制转换，还有设定计数器的值时要给DMA失能，<br>设定值之后，要给一点时间让标志位状态reset，还要清除标志位</p><p>第二个工程<br>ADC不断扫描，把数据存到DR<br>再由DMA转运，DMA由ADC硬件触发<br>需要注意的是关于ADC的初始化<br>要用RCC_ADCCLKConfig分配时钟<br>要规则通道配置<br>还要校准ADC复位和重启<br>还有extern的使用</p>]]>
-    </content>
-    <id>http://example.com/2026/11/25/261125%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
-    <link href="http://example.com/2026/11/25/261125%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
-    <published>2026-11-25T13:49:24.000Z</published>
-    <summary>
-      <![CDATA[<p>今天把DMA数据转运和DMA+ADC多通道的代码搞清楚了<br>还写了笔记，把DMA和ADC的知识梳理了一遍<br>这两个工程写清楚了其实不难<br>第一个工程<br>用DMA把数组的数据转到另一个数组<br>要注意的是因为要传数组和大小进去，DMA初始化要注意参数的类型<]]>
-    </summary>
-    <title>261125学习记录</title>
-    <updated>2026-11-25T14:01:59.145Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
-    <content>
-      <![CDATA[<p>今天练背，还是老样子，没什么进步，但还是想先保持，背部不能盲目上重量<br>晚上学习stm32，开始用笔记本记笔记，这个博客就用来写我遇到的错误和体会<br>笔记本上写我学的知识点</p>]]>
-    </content>
-    <id>http://example.com/2026/11/25/261125%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
-    <link href="http://example.com/2026/11/25/261125%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
-    <published>2026-11-25T13:49:16.000Z</published>
-    <summary>
-      <![CDATA[<p>今天练背，还是老样子，没什么进步，但还是想先保持，背部不能盲目上重量<br>晚上学习stm32，开始用笔记本记笔记，这个博客就用来写我遇到的错误和体会<br>笔记本上写我学的知识点</p>]]>
-    </summary>
-    <title>261125生活日常</title>
-    <updated>2026-11-25T13:51:29.201Z</updated>
   </entry>
 </feed>
