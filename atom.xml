@@ -10,7 +10,41 @@
   <rights>All rights reserved 2026, 彭宇豪</rights>
   <subtitle>学习记录博客</subtitle>
   <title>彭宇豪的博客</title>
-  <updated>2026-12-05T11:50:01.439Z</updated>
+  <updated>2026-12-06T11:55:35.214Z</updated>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
+    <content>
+      <![CDATA[<p>感冒了，脑袋昏昏沉沉的，休息一天</p>]]>
+    </content>
+    <id>http://example.com/2026/12/06/261206%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
+    <link href="http://example.com/2026/12/06/261206%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
+    <published>2026-12-06T11:52:36.000Z</published>
+    <summary>
+      <![CDATA[<p>感冒了，脑袋昏昏沉沉的，休息一天</p>]]>
+    </summary>
+    <title>261206学习记录</title>
+    <updated>2026-12-06T11:55:35.214Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
+    <content>
+      <![CDATA[<p>今天练肩，没什么状态，感冒了，浑身没力气<br>但还是做了平时的容量，要是我状态好，应该可以加重量吧，<br>但还是降低了有氧的强度，比平时更累<br>天气突然变冷了，还下了雨，这应该也是我感冒的原因吧<br>明天好像还要下雪，先调整一段时间吧</p>]]>
+    </content>
+    <id>http://example.com/2026/12/06/261206%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
+    <link href="http://example.com/2026/12/06/261206%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
+    <published>2026-12-06T11:52:29.000Z</published>
+    <summary>
+      <![CDATA[<p>今天练肩，没什么状态，感冒了，浑身没力气<br>但还是做了平时的容量，要是我状态好，应该可以加重量吧，<br>但还是降低了有氧的强度，比平时更累<br>天气突然变冷了，还下了雨，这应该也是我感冒的原因吧<br>明天好像还要下雪，先调整一段时间吧</p>]]>
+    </summary>
+    <title>261206生活日常</title>
+    <updated>2026-12-06T11:55:01.788Z</updated>
+  </entry>
   <entry>
     <author>
       <name>彭宇豪</name>
@@ -312,39 +346,5 @@
     </summary>
     <title>261127生活日常</title>
     <updated>2026-11-27T13:23:36.522Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
-    <content>
-      <![CDATA[<p>今天看了9-1到9-3<br>是usart的输出输出<br>串口好像是难点，我花了一些时间去理解，也只是把这几个视频看完<br>明天要把这些搞懂，写到笔记里</p>]]>
-    </content>
-    <id>http://example.com/2026/11/26/261126%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
-    <link href="http://example.com/2026/11/26/261126%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
-    <published>2026-11-26T13:27:13.000Z</published>
-    <summary>
-      <![CDATA[<p>今天看了9-1到9-3<br>是usart的输出输出<br>串口好像是难点，我花了一些时间去理解，也只是把这几个视频看完<br>明天要把这些搞懂，写到笔记里</p>]]>
-    </summary>
-    <title>261126学习记录</title>
-    <updated>2026-11-26T13:36:46.446Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
-    <content>
-      <![CDATA[<p>今天练手臂和窄推<br>能明显感到力量增加了，练完充血也有线条了<br>我的海淘快递到济南互换站了<br>应该快到了</p>]]>
-    </content>
-    <id>http://example.com/2026/11/26/261126%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
-    <link href="http://example.com/2026/11/26/261126%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
-    <published>2026-11-26T13:27:07.000Z</published>
-    <summary>
-      <![CDATA[<p>今天练手臂和窄推<br>能明显感到力量增加了，练完充血也有线条了<br>我的海淘快递到济南互换站了<br>应该快到了</p>]]>
-    </summary>
-    <title>261126生活日常</title>
-    <updated>2026-11-26T13:35:06.172Z</updated>
   </entry>
 </feed>
