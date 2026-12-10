@@ -10,7 +10,39 @@
   <rights>All rights reserved 2026, 彭宇豪</rights>
   <subtitle>学习记录博客</subtitle>
   <title>彭宇豪的博客</title>
-  <updated>2026-12-09T12:52:07.414Z</updated>
+  <updated>2026-12-10T13:05:11.770Z</updated>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <content>
+      <![CDATA[<p>今天没学</p>]]>
+    </content>
+    <id>http://example.com/2026/12/10/261210%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
+    <link href="http://example.com/2026/12/10/261210%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
+    <published>2026-12-10T13:04:35.000Z</published>
+    <summary>
+      <![CDATA[<p>今天没学</p>]]>
+    </summary>
+    <title>261210学习记录</title>
+    <updated>2026-12-10T13:05:11.770Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <content>
+      <![CDATA[<p>感冒差不多好了，打算周六重新开始</p>]]>
+    </content>
+    <id>http://example.com/2026/12/10/261210%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
+    <link href="http://example.com/2026/12/10/261210%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
+    <published>2026-12-10T13:04:27.000Z</published>
+    <summary>
+      <![CDATA[<p>感冒差不多好了，打算周六重新开始</p>]]>
+    </summary>
+    <title>261210生活日常</title>
+    <updated>2026-12-10T13:05:00.853Z</updated>
+  </entry>
   <entry>
     <author>
       <name>彭宇豪</name>
@@ -294,39 +326,5 @@
     </summary>
     <title>261202学习记录</title>
     <updated>2026-12-02T12:58:32.642Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
-    <content>
-      <![CDATA[<p>今天把第九节看完了<br>还把第九节的代码重新写了一遍<br>主要还是逻辑</p>]]>
-    </content>
-    <id>http://example.com/2026/12/01/261201%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
-    <link href="http://example.com/2026/12/01/261201%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
-    <published>2026-12-01T13:06:32.000Z</published>
-    <summary>
-      <![CDATA[<p>今天把第九节看完了<br>还把第九节的代码重新写了一遍<br>主要还是逻辑</p>]]>
-    </summary>
-    <title>261201学习记录</title>
-    <updated>2026-12-01T13:10:09.016Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
-    <content>
-      <![CDATA[<p>今天练胸，感觉状态不怎么样，但还是完成了上一次容量的训练<br>还加了一些<br>感觉进步很快，应该能在寒假前到达100kg<br>今天海淘买的耗材到了<br>一共用了10天，应该是中间有个周末，所以晚了一些</p>]]>
-    </content>
-    <id>http://example.com/2026/12/01/261201%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
-    <link href="http://example.com/2026/12/01/261201%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
-    <published>2026-12-01T13:06:24.000Z</published>
-    <summary>
-      <![CDATA[<p>今天练胸，感觉状态不怎么样，但还是完成了上一次容量的训练<br>还加了一些<br>感觉进步很快，应该能在寒假前到达100kg<br>今天海淘买的耗材到了<br>一共用了10天，应该是中间有个周末，所以晚了一些</p>]]>
-    </summary>
-    <title>261201生活日常</title>
-    <updated>2026-12-01T13:08:55.007Z</updated>
   </entry>
 </feed>
