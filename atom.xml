@@ -10,7 +10,41 @@
   <rights>All rights reserved 2026, 彭宇豪</rights>
   <subtitle>学习记录博客</subtitle>
   <title>彭宇豪的博客</title>
-  <updated>2026-12-12T10:14:41.644Z</updated>
+  <updated>2026-12-13T11:53:05.543Z</updated>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
+    <content>
+      <![CDATA[<p>今天学了spi通信，整体来说比i2c要简单<br>今天事情有点多，只学了一个多小时，明天要开始增加了</p>]]>
+    </content>
+    <id>http://example.com/2026/12/13/261213%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
+    <link href="http://example.com/2026/12/13/261213%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
+    <published>2026-12-13T11:49:25.000Z</published>
+    <summary>
+      <![CDATA[<p>今天学了spi通信，整体来说比i2c要简单<br>今天事情有点多，只学了一个多小时，明天要开始增加了</p>]]>
+    </summary>
+    <title>261213学习记录</title>
+    <updated>2026-12-13T11:53:05.543Z</updated>
+  </entry>
+  <entry>
+    <author>
+      <name>彭宇豪</name>
+    </author>
+    <category term="健身" scheme="http://example.com/tags/%E5%81%A5%E8%BA%AB/"/>
+    <content>
+      <![CDATA[<p>今天下雪了，但天气还好，我去练肩了，果然练肩完视觉效果很好，这次训练也增加了重量，很好<br>下午把每天的实验报告写了，还卷了烟<br>晚上学了一个多小时的stm32<br>明天再增加时间吧</p>]]>
+    </content>
+    <id>http://example.com/2026/12/13/261213%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/</id>
+    <link href="http://example.com/2026/12/13/261213%E7%94%9F%E6%B4%BB%E6%97%A5%E5%B8%B8/"/>
+    <published>2026-12-13T11:49:20.000Z</published>
+    <summary>
+      <![CDATA[<p>今天下雪了，但天气还好，我去练肩了，果然练肩完视觉效果很好，这次训练也增加了重量，很好<br>下午把每天的实验报告写了，还卷了烟<br>晚上学了一个多小时的stm32<br>明天再增加时间吧</p>]]>
+    </summary>
+    <title>261213生活日常</title>
+    <updated>2026-12-13T11:51:08.906Z</updated>
+  </entry>
   <entry>
     <author>
       <name>彭宇豪</name>
@@ -292,39 +326,5 @@
     </summary>
     <title>261204生活日常</title>
     <updated>2026-12-04T12:37:50.570Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
-    <content>
-      <![CDATA[<p>今天学了I2C的软件读写，逻辑还是很重要，本来很复杂的事情跟着up主一起写就会发现<br>每一步我都能看懂，但要我自己写就写不出来，要培养写代码的逻辑</p>]]>
-    </content>
-    <id>http://example.com/2026/12/04/261204%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
-    <link href="http://example.com/2026/12/04/261204%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
-    <published>2026-12-04T12:36:27.000Z</published>
-    <summary>
-      <![CDATA[<p>今天学了I2C的软件读写，逻辑还是很重要，本来很复杂的事情跟着up主一起写就会发现<br>每一步我都能看懂，但要我自己写就写不出来，要培养写代码的逻辑</p>]]>
-    </summary>
-    <title>261204学习记录</title>
-    <updated>2026-12-04T12:39:24.146Z</updated>
-  </entry>
-  <entry>
-    <author>
-      <name>彭宇豪</name>
-    </author>
-    <category term="stm32" scheme="http://example.com/tags/stm32/"/>
-    <content>
-      <![CDATA[<p>今天学了I2C通信，硬件电路，时序<br>一边看视频一边记笔记，印象比较深刻</p>]]>
-    </content>
-    <id>http://example.com/2026/12/03/261203%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/</id>
-    <link href="http://example.com/2026/12/03/261203%E5%AD%A6%E4%B9%A0%E8%AE%B0%E5%BD%95/"/>
-    <published>2026-12-03T13:33:44.000Z</published>
-    <summary>
-      <![CDATA[<p>今天学了I2C通信，硬件电路，时序<br>一边看视频一边记笔记，印象比较深刻</p>]]>
-    </summary>
-    <title>261203学习记录</title>
-    <updated>2026-12-03T13:34:42.893Z</updated>
   </entry>
 </feed>
